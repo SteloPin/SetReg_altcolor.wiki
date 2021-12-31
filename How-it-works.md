@@ -31,4 +31,4 @@ or
 SetReg_altcolor.exe runsilent showconclusion=false createregbackup=true
 or any other parameter-combinations
 
-<img src="https://user-images.githubusercontent.com/74100604/147834591-916e80ad-29d5-4025-b6d4-1fc96917ee10.png" width=50% height=50%>
+<img src="https://user-images.githubusercontent.com/74100604/147834591-916e80ad-29d5-4025-b6d4-1fc96917ee10.png" width=70% height=70%>
