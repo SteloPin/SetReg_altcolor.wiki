@@ -12,7 +12,7 @@
      - if the altcolor-file does not exist, but key dmd_colorize is set it will show 0<br/>Remember: key dmd_colorize is equal to CheckBox 'Colorize DMD (4 colors)' at VPinMAME<br/><img src="https://user-images.githubusercontent.com/74100604/147833504-129fa416-cbac-448e-8841-e1fa16aed54d.png" width=20% height=20%>
    - column 'change proposed' will show Y if a change to the registry value should be done, otherwise N<br/>
    All list entrys with 'change proposed'=Y will also be checked for later processing
-3. Now check the default settings if you may create a backup of the registry befor making any changes to the registry or if you like to log all changes to a logfile. Your preferred options can be saved with button 'Save default values'
+3. Now check the default settings if you may want to create a backup of the registry befor making changes to the registry or if you like to log all changes to a logfile. Your preferred options can be saved with button 'Save default values'
 4. To take over the proposed registry values of 'column dmd colorize after' for the checked roms, press button 'Update dmd_colorize'. The list is updated afterwards with the new values
 
 To make the process even more simple, you can call SetReg_altcolor in silent mode from command line by using parameters.
