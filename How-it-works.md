@@ -17,7 +17,7 @@
 
 To make the process even more simple, you can call SetReg_altcolor in silent mode from command line by using parameters.
 Default values will be loaded from SetReg_altcolor.ini and can be overwritten by the following parameters
-- Path to altcolor folder e.g. ''C:\Visual Pinball\VPinMAME\altcolor''
+- Path to altcolor folder (optional if other than "C:\Visual Pinball\VPinMAME\altcolor")
 - writelogfile=true|false (optional, create a logfile of processed registry entries)
 - opennotepad=true|false (optional: open logfile with notepad after processing)
 - createregbackup=true|false (optional: create a backup of registry part HKEY_CURRENT_USER\Software\Freeware\Visual PinMame)
