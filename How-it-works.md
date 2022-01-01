@@ -2,7 +2,7 @@
 
 1. Start SetReg_altcolor
 
-   <img src="https://user-images.githubusercontent.com/74100604/147820171-9a0b300e-7e24-4372-8312-897de5f51dac.png" width=50% height=50%>
+   <img src="https://user-images.githubusercontent.com/74100604/147851852-6cafd8f7-1da0-4c88-b8b7-bb3aca5da50a.png" width=50% height=50%>
 
 2. The View will list all rom-registry-entries which have been created automatically by VPinMAME or e.g. SetDMD by Pinball Bulbs
    - column 'altcolor-file exist' shows Y if the altcolor-file is already present, N if not
