@@ -26,10 +26,10 @@ Default values will be loaded from SetReg_altcolor.ini and can be overwritten by
 - writecsv=true|false (optional, create a csv-file of all registry entries)
 - runsilent=true|false (optional, run without user-interaction. Uses values from file SetReg_altcolor.ini)
 
-To start SetReg_altcolor in silent mode use e.g.
+To start SetReg_altcolor in silent-mode use e.g.
 SetReg_altcolor.exe runsilent
 or
 SetReg_altcolor.exe runsilent showconclusion=false createregbackup=true
-or any other parameter-combinations
+or with any other parameter-combination
 
 <img src="https://user-images.githubusercontent.com/74100604/147834591-916e80ad-29d5-4025-b6d4-1fc96917ee10.png" width=70% height=70%>
